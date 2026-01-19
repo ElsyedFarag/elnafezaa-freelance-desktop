@@ -1,13 +1,5 @@
-﻿using DevExpress.LookAndFeel;
-using DevExpress.Skins;
-using DevExpress.UserSkins;
-using DevExpress.XtraRichEdit.UI;
-using Microsoft.EntityFrameworkCore;
-using Multi_App_Des_Dev.Data;
-using Multi_App_Des_Dev.Pages;
+﻿using Multi_App_Des_Dev.Pages;
 using System;
-using System.Collections.Generic;
-using System.Linq;
 using System.Windows.Forms;
 
 namespace Multi_App_Des_Dev
@@ -20,7 +12,6 @@ namespace Multi_App_Des_Dev
         [STAThread]
         static void Main()
         {
-
 
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
